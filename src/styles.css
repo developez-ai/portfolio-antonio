@@ -275,3 +275,18 @@ footer p { margin: 2px 0; }
   .about-grid { grid-template-columns: 1fr; gap: 28px; }
   .hero-facts li { min-width: 140px; flex: 1; }
 }
+
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 16px;
+}
+.card-links a {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--teal);
+  text-decoration: none;
+  border-bottom: 2px solid currentColor;
+}
+.card-links a:hover { opacity: 0.75; }

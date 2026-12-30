@@ -7,6 +7,10 @@ const proyectos = [
     detalle: 'Personalizable por negocio con nombre, sector y colores. Demo funcional sin coste de servidor.',
     tags: ['React', 'Vite', 'Reservas online', 'Negocios locales'],
     acento: 'teal',
+    enlaces: [
+      { texto: 'Ver demo en vivo', url: 'https://developez-ai.github.io/reservalocal/' },
+      { texto: 'Código en GitHub', url: 'https://github.com/developez-ai/reservalocal' },
+    ],
   },
   {
     nombre: 'Gym Rutinas',
@@ -144,6 +148,15 @@ export default function App() {
                     <li key={t}>{t}</li>
                   ))}
                 </ul>
+                {p.enlaces && (
+                  <div className="card-links">
+                    {p.enlaces.map((e) => (
+                      <a key={e.url} href={e.url} target="_blank" rel="noreferrer">
+                        {e.texto} ↗
+                      </a>
+                    ))}
+                  </div>
+                )}
               </article>
             ))}
           </div>
